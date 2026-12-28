@@ -1,0 +1,6 @@
+{
+  "version": "1.2.2",
+  "apk": "IPTV-Plus.apk",
+  "size": 69360060,
+  "notes": "• Weiterschauen startet wieder an der gespeicherten Stelle\n• Serien: Die angetippte Folge läuft (nicht mehr die nächste)\n• Abgebrochene Streams: Hinweis mit „Fortsetzen“ statt stillem Schließen\n• Updates kommen ab jetzt automatisch über GitHub"
+}
